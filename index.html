@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rashid Khan — Data Analyst & CS Graduate</title>
+  <meta name="description" content="Rashid Khan is a Computer Science Graduate and Aspiring Data Analyst skilled in Python, SQL, Power BI, and modern web technologies." />
+  <meta name="keywords" content="Rashid Khan, Data Analyst, Computer Science, Python, SQL, Power BI, Portfolio" />
+  <meta name="author" content="Rashid Khan" />
+  <meta property="og:title" content="Rashid Khan — Data Analyst & CS Graduate" />
+  <meta property="og:description" content="Portfolio of Rashid Khan — CS Graduate turning data into decisions." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJcbnmAHrO_i85iGos4QaAxVNEKbHJCyczTYbCyCSvWWUNh3FaVPYHSYk&s=10">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">RK</span>
+    </div>
+  </div>
+
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Rashid Khan home">
+        <span class="logo-rk">RK</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu" role="menu">
+      <a href="#about" class="nav-mobile-link" role="menuitem">About</a>
+      <a href="#skills" class="nav-mobile-link" role="menuitem">Skills</a>
+      <a href="#projects" class="nav-mobile-link" role="menuitem">Projects</a>
+      <a href="#education" class="nav-mobile-link" role="menuitem">Education</a>
+      <a href="#certifications" class="nav-mobile-link" role="menuitem">Certifications</a>
+      <a href="#contact" class="nav-mobile-link" role="menuitem">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero-name reveal-up" style="--delay:0.1s">
+          Rashid<br/><span class="hero-name-gradient">Khan</span>
+        </h1>
+
+        <div class="hero-typewriter reveal-up" style="--delay:0.2s" aria-live="polite">
+          <span class="typewriter-static">I turn data into&nbsp;</span>
+          <span class="typewriter-dynamic" id="typewriter"></span>
+          <span class="typewriter-cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-desc reveal-up" style="--delay:0.3s">
+          Computer Science graduate with a passion for transforming raw data into
+          actionable intelligence. Building at the intersection of engineering and analytics.
+        </p>
+
+        <div class="hero-actions reveal-up" style="--delay:0.4s">
+          <a href="#" class="btn btn-primary" download aria-label="Download CV">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Let's Talk
+          </a>
+        </div>
+
+        <div class="hero-socials reveal-up" style="--delay:0.5s">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="mailto:rashid@example.com" class="social-link" aria-label="Send email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right" style="--delay:0.3s" aria-hidden="true">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <div class="avatar-initials">RK</div>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-dot"></div>
+          </div>
+        </div>
+
+        <div class="hero-stat-cards">
+          <div class="stat-card">
+            <span class="stat-num" data-target="15">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="8">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="5">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section" aria-label="About Me">
+      <div class="container">
+        <div class="section-label reveal-up">About</div>
+        <div class="about-grid">
+          <div class="about-left reveal-up">
+            <h2 class="section-title">Bridging Code<br/>& <span class="gradient-text">Analytics</span></h2>
+            <p class="about-body">
+              I'm a Computer Science graduate who found my calling at the intersection of software engineering and data science. My academic foundation gave me strong programming instincts — but it was working with real datasets that showed me how transformative data-driven thinking can be.
+            </p>
+            <p class="about-body">
+              I specialize in cleaning messy data, building visual dashboards, and communicating findings that drive real decisions. Whether it's a Python script automating a pipeline or a Power BI dashboard presenting KPIs to stakeholders — I build things that work and insights that land.
+            </p>
+            <p class="about-body">
+              I'm actively seeking opportunities where I can grow alongside experienced teams, contribute meaningful analysis, and keep learning every single day.
+            </p>
+            <div class="about-tags">
+              <span class="tag">Problem Solver</span>
+              <span class="tag">Data Enthusiast</span>
+              <span class="tag">Continuous Learner</span>
+              <span class="tag">Team Player</span>
+            </div>
+          </div>
+          <div class="about-right reveal-right">
+            <div class="about-card">
+              <div class="about-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <h3>Data Analytics</h3>
+              <p>Transforming raw numbers into clear narratives through SQL, Python, and BI tools.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3>Web Development</h3>
+              <p>Building clean, responsive interfaces with modern HTML, CSS, JS, and Python backends.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <h3>Critical Thinking</h3>
+              <p>Approaching every problem with structured analysis and a curiosity-first mindset.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section" aria-label="Skills">
+      <div class="container">
+        <div class="section-label reveal-up">Expertise</div>
+        <h2 class="section-title centered reveal-up">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+        <p class="section-sub reveal-up">A curated toolkit built through coursework, projects, and continuous self-study.</p>
+
+        <div class="skills-grid">
+
+          <div class="skill-category reveal-up" style="--delay:0s">
+            <div class="skill-cat-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>Frontend Development</span>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>HTML5</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>CSS3</span><span class="skill-pct">55%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>JavaScript</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Next.js</span><span class="skill-pct">60%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.1s">
+            <div class="skill-cat-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span>Programming</span>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Python</span><span class="skill-pct">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>SQL</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.2s">
+            <div class="skill-cat-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span>Data Analytics</span>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Excel</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Power BI</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Data Visualization</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Data Cleaning</span><span class="skill-pct">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up" style="--delay:0.3s">
+            <div class="skill-cat-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+              <span>Professional Skills</span>
+            </div>
+            <div class="soft-skills">
+              <span class="soft-skill">Communication</span>
+              <span class="soft-skill">Teamwork</span>
+              <span class="soft-skill">Problem Solving</span>
+              <span class="soft-skill">Critical Thinking</span>
+              <span class="soft-skill">Time Management</span>
+              <span class="soft-skill">Adaptability</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section" aria-label="Projects">
+      <div class="container">
+        <div class="section-label reveal-up">Work</div>
+        <h2 class="section-title centered reveal-up">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-sub reveal-up">A selection of builds that showcase my range across development and analytics.</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal-up" style="--delay:0s" aria-label="Travel Planner Website project">
+            <div class="project-img" aria-hidden="true">
+              <div class="project-img-bg project-img-1"></div>
+              <div class="project-img-overlay">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Travel Planner</h3>
+              <p class="project-desc">An interactive travel planning web application that helps users discover destinations, plan itineraries, and organize trip details with a clean, intuitive UI.</p>
+              <div class="project-links">
+                <a href="#" class="plink plink-demo" aria-label="Live demo of Travel Planner">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="plink plink-github" aria-label="GitHub repo for Travel Planner">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up" style="--delay:0.1s" aria-label="Data Analytics Dashboard project">
+            <div class="project-img" aria-hidden="true">
+              <div class="project-img-bg project-img-2"></div>
+              <div class="project-img-overlay">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><rect x="2" y="2" width="20" height="20" rx="2"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">Python</span><span class="ptag">SQL</span><span class="ptag">Power BI</span>
+              </div>
+              <h3 class="project-title">Analytics Dashboard</h3>
+              <p class="project-desc">A comprehensive data analytics dashboard visualizing key business metrics, built with Python for ETL and Power BI for interactive visual reporting.</p>
+              <div class="project-links">
+                <a href="#" class="plink plink-demo" aria-label="Live demo of Analytics Dashboard">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="plink plink-github" aria-label="GitHub repo for Analytics Dashboard">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up" style="--delay:0.2s" aria-label="Personal Portfolio Website project">
+            <div class="project-img" aria-hidden="true">
+              <div class="project-img-bg project-img-3"></div>
+              <div class="project-img-overlay">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span>
+              </div>
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-desc">This portfolio itself — a premium, dark-themed personal site with glassmorphism effects, scroll animations, and a responsive layout built without frameworks.</p>
+              <div class="project-links">
+                <a href="#" class="plink plink-demo" aria-label="Live demo of Portfolio Website">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="plink plink-github" aria-label="GitHub repo for Portfolio Website">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up" style="--delay:0.3s" aria-label="Landing Page Designs project">
+            <div class="project-img" aria-hidden="true">
+              <div class="project-img-bg project-img-4"></div>
+              <div class="project-img-overlay">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Bootstrap</span>
+              </div>
+              <h3 class="project-title">Landing Page Designs</h3>
+              <p class="project-desc">A collection of modern, conversion-optimized landing pages for SaaS, e-commerce, and service businesses — showcasing layout, typography, and UI thinking.</p>
+              <div class="project-links">
+                <a href="#" class="plink plink-demo" aria-label="Live demo of Landing Pages">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="plink plink-github" aria-label="GitHub repo for Landing Pages">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education-section" aria-label="Education">
+      <div class="container">
+        <div class="section-label reveal-up">Background</div>
+        <h2 class="section-title centered reveal-up"><span class="gradient-text">Education</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="tcard-header">
+                <div>
+                  <span class="tcard-year">2022 — 2026</span>
+                  <h3 class="tcard-title">Bachelor of Science in Computer Science</h3>
+                  <span class="tcard-institution">University of Mianwali,Pak</span>
+                </div>
+                <div class="tcard-badge">BSCS</div>
+              </div>
+              <p class="tcard-desc">
+                Completed a four-year program covering algorithms, data structures, databases, and networking. Graduated with a strong academic foundation and multiple project completions in web development and data science.
+              </p>
+              <div class="tcard-highlights">
+                <span class="highlight">Data Structures</span>
+                <span class="highlight">Database Systems</span>
+                <span class="highlight">Computer Networks</span>
+                <span class="highlight">Machine Learning</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" style="--delay:0.15s">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="tcard-header">
+                <div>
+                  <span class="tcard-year">2019 — 2021</span>
+                  <h3 class="tcard-title">Intermediate in Computer Science</h3>
+                  <span class="tcard-institution">Higher Secondary School, Makerwal</span>
+                </div>
+                <div class="tcard-badge">Ics</div>
+              </div>
+              <p class="tcard-desc">
+                Completed intermediate studies with a focus on mathematics and physics, building a strong quantitative foundation that feeds directly into data-driven problem solving.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section certs-section" aria-label="Certifications">
+      <div class="container">
+        <div class="section-label reveal-up">Credentials</div>
+        <h2 class="section-title centered reveal-up">Certifications &amp; <span class="gradient-text">Courses</span></h2>
+        <p class="section-sub reveal-up">Continuous learning through recognized platforms and programs.</p>
+
+        <div class="certs-grid">
+
+          <div class="cert-card reveal-up" style="--delay:0s">
+            <div class="cert-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Google</span>
+              <h3 class="cert-title">Google Data Analytics Certificate</h3>
+              <span class="cert-year">2024</span>
+            </div>
+            <div class="cert-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay:0.1s">
+            <div class="cert-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Microsoft</span>
+              <h3 class="cert-title">Power BI Data Analyst Associate</h3>
+              <span class="cert-year">2024</span>
+            </div>
+            <div class="cert-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay:0.2s">
+            <div class="cert-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Coursera</span>
+              <h3 class="cert-title">Python for Everybody Specialization</h3>
+              <span class="cert-year">2025</span>
+            </div>
+            <div class="cert-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay:0.3s">
+            <div class="cert-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">HackerRank</span>
+              <h3 class="cert-title">SQL Advanced Certificate</h3>
+              <span class="cert-year">2026</span>
+            </div>
+            <div class="cert-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay:0.4s">
+            <div class="cert-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Udemy</span>
+              <h3 class="cert-title">The Web Developer Bootcamp</h3>
+              <span class="cert-year">2025</span>
+            </div>
+            <div class="cert-arrow" aria-hidden="true">→</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section" aria-label="Contact">
+      <div class="container">
+        <div class="section-label reveal-up">Get in Touch</div>
+        <h2 class="section-title centered reveal-up">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-sub reveal-up">Open to full-time roles, internships, and freelance projects in data analytics and web development.</p>
+
+        <div class="contact-grid">
+          <div class="contact-left reveal-up">
+            <div class="contact-info-card">
+              <a href="mailto:rashid@example.com" class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Email</span>
+                  <span class="contact-item-value">rashidkhan1.dev@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">LinkedIn</span>
+                  <span class="contact-item-value">linkedin.com/in/rashidkhan</span>
+                </div>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">GitHub</span>
+                  <span class="contact-item-value">github.com/rashidkhan</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right reveal-right">
+            <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Full Name</label>
+                  <input type="text" id="fname" name="name" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="femail">Email Address</label>
+                  <input type="email" id="femail" name="email" placeholder="your@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="fsubject">Subject</label>
+                <input type="text" id="fsubject" name="subject" placeholder="What's this about?" required />
+              </div>
+              <div class="form-group">
+                <label for="fmessage">Message</label>
+                <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about the opportunity or project…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              </button>
+              <div id="formMsg" class="form-message" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-rk">RK</span>
+          <span class="footer-name">Rashid Khan</span>
+        </div>
+        <p class="footer-copy">© 2026 Rashid Khan. Crafted with precision.</p>
+        <div class="footer-socials">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="mailto:rashid@example.com" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
